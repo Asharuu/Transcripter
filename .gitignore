@@ -1,41 +1,14 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
+# Rust build artifacts
+/target/
 
-# Virtual Environments
-.venv/
-venv/
-ENV/
-env/
-
-# Environment Variables & Secrets
+# Environment variables & secrets
 .env
 .env.local
 *.key
 *.pem
 *.token
 
-# Application Local Data & Logs
+# Application local data & logs
 transcripts/
 temp_audio/
 recordings/
@@ -43,13 +16,13 @@ recordings/
 *.sqlite3
 *.db
 
-# IDE & Editor files
+# IDE & editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Windows System Files
+# Windows system files
 Thumbs.db
 ehthumbs.db
 Desktop.ini
